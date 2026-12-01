@@ -92,6 +92,10 @@ If you use this code, please cite:
 }
 ```
 
+## License
+
+This project is released under the MIT License. See [LICENSE](LICENSE).
+
 ## Contact
 
 Hanwen Huang, Department of Biostatistics, Data Science and Epidemiology, Augusta University.
